@@ -12,5 +12,5 @@ Add below to your pom.xml. You should get the latest dependency jar from https:/
 
 Also we need to install the testNG plugin to the IDE.
 For this Go to Help >> Eclipse Market Place >> search for "TestNG"
-![](https://user-images.githubusercontent.com/20108932/205068469-3f90e25a-eba5-4b67-b171-a2f296692108.png)
+![](https://github.com/yumaniranaweera/KB/blob/main/images/QA%20blogging/testNG1.png)
 
